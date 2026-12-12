@@ -29,7 +29,12 @@ The brief itself names third-packet, unwashed mug and the
 assignment deadline as example details, so plain versions of
 those families crowd; K and F use specifics outside that set.
 K and F tie on the sheet, so the CAP-44 blind duel between them
-decides the winner constant below.
+decides the winner constant below: K won 32/32 duels under each
+of two independent blind judges (seed 121612, Wilson LB 0.8928),
+both scoring K (3,3,3,2,3) over F (2,2,2,3,2) with C1 deciding —
+the 1-star sink complaint reads as rating the owner's choices,
+while the 3-star spa line reads as rating the experience. The
+winner constant below is the duel winner.
 """
 
 CANDIDATES = {
@@ -50,9 +55,8 @@ SCORES = {
     "B": (3, 3, 3, 3, 2),
 }
 
-# Sheet-tied top pair; provisional winner until the blind duel
-# verdict is recorded in the lane gate sheet.
-WINNER = "F"
+# Sheet-tied top pair; blind duel winner (32/32, both judges).
+WINNER = "K"
 
 
 def check_line(text):
